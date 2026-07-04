@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <style type="text/css">
+table {
+  border-collapse: collapse;
+  border: 2px solid rgb(140 140 140);
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+    </style>    
+  </head>
+  <body>
+    <pre>
+      <code>
+PT100Ω ＝＞温度値に変換====
+
+<table border="1">
+  <tr>
+    <th>抵抗値を入力</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td><input type="number" id="pt_to_temp" value="100"></td>
+    <td>Ω　</td>
+  </tr>  
+</table>
+<button id="btn_pt_to">変換</button>
+
+<table border="1">
+  <tr>
+    <th>温度値</th>
+    <th>単位</th>
+  </tr>
+  <tr>
+    <td><span id="pt_to_temp_ans"></span></td>
+    <td>℃　</td>
+  </tr>
+</table>
+
+温度 ＝＞抵抗値に変換====
+
+<table border="1">
+  <tr>
+    <th>温度値を入力</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td><input type="number" id="temp_to_pt" value="25.5"></td>
+    <td>℃　</td>
+  </tr>  
+</table>
+<button id="btn_temp_to">変換</button>
+
+<table border="1">
+  <tr>
+    <th>温度値</th>
+    <th>単位</th>
+  </tr>
+  <tr>
+    <td><span id="temp_to_pt_ans"></span></td>
+    <td>Ω　</td>
+  </tr>
+</table>
+
+      </code>
+    </pre>
+        <script type="module" src="main.js"></script> 
+  </body>
+</html>
